@@ -1,0 +1,24 @@
+.page { min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); }
+
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 1.4rem 2.5rem; border-bottom: 1px solid var(--border); }
+.logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--ink); letter-spacing: -0.02em; }
+.logo span { color: var(--accent); }
+.links { display: flex; gap: 2rem; }
+.links a { font-family: 'DM Mono', monospace; font-size: 0.78rem; color: var(--muted); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
+.links a:last-child { color: var(--accent); }
+.links a:hover { color: var(--ink); }
+
+.main { flex: 1; padding: 5rem 2.5rem 3rem; max-width: 860px; }
+.tag { display: inline-block; font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent2); border: 1px solid var(--accent2); padding: 0.25rem 0.65rem; border-radius: 2px; margin-bottom: 2rem; opacity: 0.8; }
+.headline { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(3rem, 8vw, 6rem); line-height: 1.05; letter-spacing: -0.03em; color: var(--ink); margin-bottom: 1.8rem; }
+.headline em { font-style: italic; color: var(--accent); }
+.sub { font-size: 0.9rem; line-height: 1.8; color: var(--muted); max-width: 440px; margin-bottom: 3rem; }
+.sub strong { color: var(--ink); font-weight: 400; }
+
+.cardRow { display: flex; gap: 1rem; flex-wrap: wrap; }
+.card { display: flex; flex-direction: column; gap: 0.5rem; padding: 1.2rem 1.5rem; border: 1px solid var(--border); border-radius: 6px; text-decoration: none; background: var(--surface); transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; min-width: 110px; }
+.card:hover { border-color: var(--ink); transform: translateY(-3px); box-shadow: 0 8px 24px var(--shadow); }
+.cardNum { font-size: 0.6rem; color: var(--muted); letter-spacing: 0.1em; }
+.cardLabel { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.95rem; color: var(--ink); }
+
+.footer { padding: 1.2rem 2.5rem; border-top: 1px solid var(--border); font-size: 0.68rem; color: var(--muted); letter-spacing: 0.04em; }

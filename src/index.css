@@ -1,0 +1,20 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #f5f0e8;
+  --ink: #1a1207;
+  --accent: #e8400c;
+  --accent2: #1a6b3c;
+  --muted: #8a7d6a;
+  --surface: #ede8dc;
+  --border: #c8bfaa;
+  --shadow: rgba(26,18,7,0.12);
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  font-family: 'DM Mono', monospace;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
